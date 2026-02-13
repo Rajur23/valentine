@@ -1,0 +1,174 @@
+{
+  "names": {
+    "sender": "RAJU",
+    "receiver": "MALU"
+  },
+  "theme": {
+    "primaryColor": "#ff7ab2",
+    "secondaryColor": "#ff4d8d",
+    "accentColor": "#ffc0cb",
+    "fontFamily": "Arial, sans-serif"
+  },
+  "content": {
+    "title": "Will you be my Valentine?",
+    "subtitle": "Choose wisely. (The \"No\" button is... shy.)",
+    "yesButtonText": "YES ❤️",
+    "noButtonText": "NO 💔",
+    "successMessage": "💖 YAYYYYY!!! 💖",
+    "successSubtitle": "That's the best decision you've ever made ❤️😘",
+    "giftsTitle": "💝 Your Valentine Gifts 💝",
+    "giftsSubtitle": "Click here for the Valentine gifts,POOKIE",
+    "songsTitle": "Our Love Sounds Like This!🎵",
+    "photosTitle": "Every Moment with You!📸",
+    "letterTitle": "To the Girl I Love most!❤️",
+    "prosConsTitle": "Why You Should Choose me as Your Valentine ❤️",
+    "prosConsSubtitle": "Nothing!!!!"
+  },
+  "media": {
+    "mainBearGif": "/src/assets/cute-bear.gif",
+    "musicBearGif": "/src/assets/music-bear.gif",
+    "comfortBearGif": "/src/assets/comfort-bear.gif",
+    "kissBearGif": "/src/assets/kiss-bears.gif",
+    "photoBearGif": "/src/assets/photo-bear.gif",
+    "loveYouBearGif": "/src/assets/love-you-bear.gif",
+    "childGif": "/src/assets/child.gif",
+    "roseBearGif": "/src/assets/rose-bear.gif",
+    "cookBearGif": "/src/assets/cook-bear.gif",
+    "kissSingleBearGif": "/src/assets/kiss-bear.gif",
+    "leftButton": "/src/assets/left-button.png",
+    "rightButton": "/src/assets/right-button.png",
+    "envelopeSeal": "❤️"
+  },
+  "gifts": {
+    "gift1": "/src/assets/gift/gift1.jpg",
+    "gift2": "/src/assets/gift/gift2.jpg", 
+    "gift3": "/src/assets/gift/gift3.jpg"
+  },
+  "couplePhotos": [
+    {
+      "image": "/src/assets/couple_photo/RAHUL1.jpg",
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL2.jpg", 
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL3.jpg",
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL4.jpg",
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL5.jpg",
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL6.jpg",
+      
+    }
+    {
+      "image": "/src/assets/couple_photo/RAHUL7.jpg",
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL8.jpg",
+      
+    },
+    {
+      "image": "/src/assets/couple_photo/RAHUL9.jpg",
+      
+    },
+  ],
+  "prosCons": [
+    {
+      "gif": "/src/assets/cook-bear.gif",
+      "text": "I'll cook your fav food like it's my love language 🍳"
+    },
+    {
+      "gif": "/src/assets/comfort-bear.gif", 
+      "text": "Unlimited comfort and care"
+    },
+    {
+      "gif": "/src/assets/cute-bear.gif",
+      "text": "I listen… like actually listen"
+    },
+    {
+      "gif": "/src/assets/kiss-bears.gif",
+      "text": "Unlimited hugs & kisses\n(non-negotiable 😏)"
+    },
+    {
+      "gif": "/src/assets/photo-bear.gif",
+      "text": "Your personal photographer for all the cute moments 📸"
+    },
+    {
+      "gif": "/src/assets/music-bear.gif",
+      "text": "Live singing performances… just for you 🎶😉"
+    }
+  ],
+  "songs": [
+    {
+      "id": 1,
+      "title": "Thaimai",
+      "duration": "2:46",
+      "album": "Theri",
+      "artist": "",
+      "cover": "/src/assets/album-covers/thaimai.jpg",
+      "audio": "/src/assets/songs/thaimai.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Thoominal",
+      "duration": "4:59", 
+      "album": "Mudhugauv",
+      "artist": "",
+      "cover": "/src/assets/album-covers/THOOMINAL.jpg",
+      "audio": "/src/assets/songs/THOOMINAL.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Walk of Bride",
+      "duration": "04:51",
+      "album": "Agam",
+      "artist": "",
+      "cover": "/src/assets/album-covers/walk.jpg",
+      "audio": "/src/assets/songs/walk.mp3"
+    },
+    {
+      "id": 4,
+      "title": "Mayajaalame",
+      "duration": "3:45",
+      "album": "Sarvam Maya",
+      "artist": "",
+      "cover": "/src/assets/album-covers/mayajalame.jpg",
+      "audio": "/src/assets/songs/mayajalame.mp3"
+    },
+    
+  ],
+  "letter": {
+    "title": "My Dearest Pookie,",
+    "content": [
+      "I LOVE YOUU SOOO MUCH KUTTY KURANGEEEEEEEEE.",
+      "Kore veshamipichitum koodee ninnen THANKYOUUUUU....LOVEE YOUU MWUAHHAAAA.",
+      "THANKYOUUU FOR LOVING MEEE SO DEEPLYYY.",
+      "WITH LOVE",
+      "YOUR KAZHIVERI"
+    ],
+    "signature": "Forever yours,\nRAJU"
+  },
+  "navigation": {
+    "backToLove": "Back to Love",
+    "backToGifts": "Back to Gifts",
+    "backToPhotos": "Back to Photos",
+    "backToSongs": "Back to Songs",
+    "backToLetter": "Back to Letter"
+  },
+  "tooltips": {
+    "previous": "Previous",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause"
+  }
+}
